@@ -1,0 +1,235 @@
+{
+  "editor.fontSize": 14, // Use 18 for Screen Recordings
+  "debug.console.fontSize": 14, // Use 18 for Screen Recordings
+  "terminal.integrated.fontSize": 14, // Use 3 for Screen Recordings
+  "window.zoomLevel": 0,
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+
+  // Uncomment Below for Recording...
+
+  // "editor.fontSize": 18, // Use 18 for Screen Recordings
+  // "debug.console.fontSize": 18, // Use 18 for Screen Recordings
+  // "terminal.integrated.fontSize": 18, // Use 18 for Screen Recordings
+  // "window.zoomLevel": 3, // Use 3 for Screen Recordings
+  // "editor.quickSuggestions": {
+  //   "comments": "off",
+  //   "strings": "off"
+  //   "other": "on",
+  // },
+  // "editor.lightbulb.enabled": "off",
+  // "editor.parameterHints.enabled": false,
+  "editor.hover.enabled": "on",
+  // "editor.inlineSuggest.enabled": false,
+  // "editor.suggest.showSnippets": false,
+  // "github.copilot.nextEditSuggestions.enabled": false,
+
+  // END - Recording specific settings
+
+  // General settings
+
+  "editor.wordBasedSuggestions": "off",
+  "workbench.colorTheme": "Origamid Next",
+  "workbench.iconTheme": "ayu",
+  "editor.fontFamily": "Source Code Pro",
+  "debug.console.fontFamily": "Source Code Pro",
+  "editor.fontWeight": "500",
+  "terminal.integrated.fontWeight": "600",
+  "workbench.settings.openDefaultSettings": true,
+  "workbench.settings.useSplitJSON": true,
+  "workbench.settings.editor": "json",
+  "workbench.startupEditor": "newUntitledFile",
+  "editor.tabSize": 4,
+  "editor.formatOnSave": true,
+  // "editor.defaultFormatter": "biomejs.biome",
+  "editor.quickSuggestionsDelay": 200,
+  "editor.dragAndDrop": false,
+  "editor.minimap.enabled": false,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.suggestSelection": "first",
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.snippetSuggestions": "top",
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.showSuggestionsAsSnippets": false,
+  "files.autoSave": "onFocusChange",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "diffEditor.useInlineViewWhenSpaceIsLimited": false,
+  "editor.suggest.showSnippets": true,
+
+  // Aumenta a indentação das pastas/arquivos
+  "workbench.tree.indent": 20,
+
+  // Mostra linhas guia de indentação
+  "workbench.tree.renderIndentGuides": "always",
+
+  // Compacta pastas únicas (desative se preferir ver todas)
+  "explorer.compactFolders": false,
+
+  // Mostra linhas destacando a hierarquia
+  "workbench.colorCustomizations": {
+    "tree.indentGuidesStroke": "#4a4a4a"
+  },
+
+  // Ativa ícones nas pastas do Material Icons
+  "material-icon-theme.folders.theme": "specific",
+
+  // Aumenta espaçamento entre itens
+  "workbench.list.defaultFindMode": "highlight",
+
+  "files.exclude": {
+    "**/.git": true,
+    "**/.mypy_cache": true
+  },
+
+  // Zen Mode settings
+  "zenMode.centerLayout": false,
+  "zenMode.fullScreen": true,
+  "zenMode.hideLineNumbers": false,
+
+  // Copilot settings
+  "github.copilot.chat.agent.thinkingTool": true,
+  "github.copilot.chat.codesearch.enabled": true,
+  "github.copilot.chat.newWorkspace.useContext7": true,
+
+  "python.analysis.addHoverSummaries": true,
+  "python.defaultInterpreterPath": "c:\\Users\\Aronfb\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      // "source.fixAll": "explicit"
+      "source.organizeImports": "explicit"
+    }
+  },
+
+  "[toml]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true
+  },
+  "python.analysis.inlayHints.variableTypes": true,
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "python.analysis.typeCheckingMode": "standard", // Disable Pylance Checking so MyPy Extension is only used
+  "python.analysis.autoFormatStrings": true,
+
+  // Code Runner settings
+  "code-runner.clearPreviousOutput": true,
+  "code-runner.showExecutionMessage": false,
+  "code-runner.ignoreSelection": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.executorMap": {
+    "python": "\"$pythonPath\" -u $fullFileName"
+  },
+  "code-runner.enableAppInsights": false,
+
+  // HTML and Web Development settings
+  "[html]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[javascript][javascriptreact][typescript][typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.tabSize": 2,
+    "editor.formatOnSave": true
+  },
+  "[json][jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.tabSize": 2
+  },
+  "[css][scss][less]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.tabSize": 2
+  },
+  "files.associations": {
+    "*.svg": "html",
+    "*.js": "javascriptreact"
+  },
+  "biome.lspBin": "/mnt/c/Users/Aronfb/AppData/Roaming/npm/biome",
+
+  // Plaintext settings
+  "[plaintext]": {
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    }
+  },
+
+  // Shell script settings
+  "[shellscript]": {
+    "editor.defaultFormatter": "foxundermoon.shell-format"
+  },
+
+  // Notebook settings
+  "notebook.defaultFormatter": "charliermarsh.ruff",
+
+  "notebook.insertFinalNewline": true,
+
+  "notebook.lineNumbers": "on",
+  "notebook.scrolling.revealNextCellOnExecute": "none",
+
+  // SQL Tools settings
+  "sqltools.useNodeRuntime": true,
+  "liveServer.settings.donotShowInfoMsg": true,
+
+  // Miscellaneous settings (Likely added Dynamically)
+
+  "evenBetterToml.schema.enabled": true,
+  "evenBetterToml.schema.associations": {
+    ".*pyproject\\.toml$": "https://json.schemastore.org/pyproject.json"
+  },
+
+  // Jupyter - Configurações Globais (não afetam arquivos .py)
+  "jupyter.widgetScriptSources": ["jsdelivr.com", "unpkg.com"],
+  "jupyter.themeMatplotlibPlots": true,
+  "jupyter.askForKernelRestart": false,
+  "jupyter.enableExtendedPythonKernelCompletions": true,
+  "jupyter.interactiveWindow.textEditor.executeSelection": true,
+
+  // Notebook - Configurações Globais
+  "notebook.output.textLineLimit": 500,
+  "notebook.output.scrolling": true,
+  "notebook.output.wordWrap": true,
+  "notebook.consolidatedOutputButton": true,
+  "notebook.diff.enablePreview": true,
+  "notebook.formatOnSave.enabled": true,
+  "notebook.codeActionsOnSave": {
+    "notebook.source.organizeImports": "explicit"
+  },
+
+  // Configurações APENAS para arquivos .ipynb
+
+  "[notebook]": {
+    // IntelliSense - Autocomplete ao digitar "."
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.parameterHints.enabled": true,
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.wordBasedSuggestions": "matchingDocuments",
+    "editor.acceptSuggestionOnEnter": "on",
+
+    // Python - Análise de código
+    "python.languageServer": "Pylance",
+    "python.analysis.completeFunctionParens": true,
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.typeCheckingMode": "basic"
+  },
+  "vsicons.dontShowNewVersionMessage": true,
+  "biome.suggestInstallingGlobally": false,
+  "chat.viewSessions.orientation": "stacked",
+  "json.schemaDownload.trustedDomains": {
+    "https://schemastore.azurewebsites.net/": true,
+    "https://raw.githubusercontent.com/": true,
+    "https://www.schemastore.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://json-schema.org/": true,
+    "https://biomejs.dev": true
+  }
+}
